@@ -16,7 +16,14 @@ enum class TokenType {
     RPAREN,
     PRINT,
     END_OF_FILE,
-    UNKNOWN
+    UNKNOWN,
+    IF,
+    ELSE,
+    GREATER,
+    LESS,
+    LBRACE,
+    RBRACE,
+    EQUAL_EQUAL,
 };
 
 struct Token {
